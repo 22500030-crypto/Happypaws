@@ -1,0 +1,228 @@
+*{margin: 0;
+box-sizing: border-box;
+text-decoration: none;
+list-style: none;}
+.cabeçalho{display: grid;
+    width: 100%;
+grid-template-columns: 5fr 15fr 1fr 1fr 1fr 2fr;
+column-gap: 30px;
+
+grid-template-rows: 2fr 1fr;
+background-color: #71CDF4;
+font-size: 24;
+align-items: center;
+}
+.pesquisa{
+padding: 6.5px;
+border: none;
+font-size: 20;
+height: 40px;
+width: 100%;
+}
+.categorias{
+font-size: 24;
+height: 100%;
+grid-column: 1 / -1;
+display: grid;
+grid-template-columns: repeat(8,1fr);
+justify-items: center;
+align-items: center;
+background-color: white;
+}
+.lupa{
+    width: 40px;
+    height: 40px;
+background-color: white;
+}
+
+#pesquisaHolder {
+    width: 100%;
+    display: flex;
+    justify-content: stretch;
+}
+.serviços{
+display: grid;
+grid-template-columns: repeat(5, 1fr);
+padding-left: 5%;}
+.produtos_cachorro{
+display: grid;
+grid-template-columns:  repeat(6, 1fr);
+position: relative;
+left: 50px;
+}
+.prodcao_legenda{
+    display: grid;
+    grid-template-columns:  repeat(6, 1fr);
+    position: relative;
+    left: 50px;
+    font-size: 32;
+}
+.text-ração-cão{
+position: relative;
+left: 20px;
+}
+.text-petisco-cão{
+position: relative;
+left: 20px;
+}
+.text-higiene-cão{
+position: relative;
+left: 15px;
+}
+.text-brinquedos-cão{
+position: relative;
+right: 10px;
+}
+.produtos_gato{
+display: grid;
+grid-template-columns:  repeat(6, 1fr);
+position: relative;
+left: 50px;
+}
+.prodgato_legenda{
+display: grid;
+grid-template-columns:  repeat(6, 1fr);
+position: relative;
+left: 50px;
+font-size: 32;
+}
+.cartaz-cuidados{
+display: grid;
+grid-template-columns: 1fr 1fr 1fr 1fr; 
+position:relative; 
+left: 200px;
+}
+.h2{
+position: relative;
+left: 50px;
+}
+.text-ração-gato{
+position: relative;
+left: 25px;
+}
+.text-petisco-gato{
+position: relative;
+left: 20px;
+}
+.text-areia-gato{
+position: relative;
+left: 25px;
+}
+.footer{
+background-color: #FAF55D;
+}
+.footer-titulo{
+display: grid;
+grid-template-columns: 1fr 1fr 1fr 1fr;
+position: relative;
+left: 50px;
+}
+.footer_texto{
+display: grid;
+grid-template-columns: 1fr 1fr 1fr 1fr;
+position: relative;
+left: 15px;
+font-size: 20;
+}
+.footer_img_direitos{
+display: grid;
+grid-template-columns: 0.3fr 0.3fr 3fr 1.5fr;
+position: relative;
+left: 50px;
+font-size: 20
+}
+.form_assunto>li>div{
+    display: grid;
+    grid-template-columns: 13px 1fr ;
+    gap: 10px;
+}
+.form_permissão{
+    display: grid;
+    grid-template-columns: 13px 1fr ;
+    gap: 10px;
+}
+.form_contato{
+position: relative;
+left: 700px;
+}
+form>button{
+background-color: rgb(5, 177, 5);
+padding: 10px;
+position: relative;
+left: 40px;
+border: none;
+}
+.login_h2{
+position: relative;
+left: 80px;
+}
+.quemsomos{
+font-size: 20;
+position: relative;
+left: 300px;
+}
+.grade_produtos_img{
+display: grid;
+grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+position: relative;
+left: 50px;
+
+}
+.grade_produtos_nome{
+display: grid;
+grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+position: relative;
+left: 70px;
+font-size: 30;
+font-weight: 700;
+}
+.grade_produtos_preco{
+display: grid;
+grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+position: relative;
+left: 100px;
+font-size: 30;
+}
+.prod_carrinho{
+display: grid;
+position: relative;
+left: 400px;
+}
+.prod_carrinho_img{
+display: grid;
+grid-template-rows: 1fr;
+width: 30%;
+height: 30%;
+gap: 100px;
+}
+.prod_carrinho_txt{
+font-size: 30;
+position: relative;
+left: 130px;
+bottom: 675px;
+}
+.img_serviço{
+display: grid;
+grid-template-columns: 1fr 1fr;
+position: relative;
+left: 250px;
+}
+.saude{
+position: relative;
+left: 700px;
+}
+.btn_carrinho{
+    position: relative;
+    left: 700px;
+    bottom: 600px;
+    padding: 10px;
+    font-size: 20;
+    background-color: rgb(5, 177, 5);
+}
+.grade_produtos_fav{
+  display: grid;
+grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+position: relative;
+left: 200px;
+bottom: 250px;
+}
